@@ -67,3 +67,5 @@ Frontity WP plugin adds the next queries to the REST API:
 - **latest=true**
   - Adds a `latest` array, similar to other taxonomies.
   - Adds a new endpoint to `/wp/v2/latest` in `_links` to retrieve that taxonomy when using `_embed=true`.
+
+     **Not implemented yet.**
