@@ -1,0 +1,1 @@
+- [List of REST API opt-in queries](https://github.com/frontity/wp-plugin/wiki/REST-API-opt-in-queries)
