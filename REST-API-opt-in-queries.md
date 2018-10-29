@@ -13,9 +13,9 @@ Frontity WP plugin adds the next queries to the REST API:
 
     Disables the internal cache of the Html Purifier. **Not implemented yet.**
 
-- **htmlPurifierAllowedAttributes=attr1,attr2...**
+- **htmlPurifierAllowedAttributes=tag:attr1,tag:attr2...**
 
-    Don't remove these attributes from the content html. **Not implemented yet.**
+    Don't remove these attributes from the content html. Use first the tag followed by a colon and the atribute: `tag:attribute`. For example, `div:data-title` or `iframe:frameborder`. **Not implemented yet.**
 
 ### Content Media
 
@@ -37,4 +37,10 @@ Frontity WP plugin adds the next queries to the REST API:
 - **disableContentMediaTransients=true**
 
     Disable the use of WP transients each time a `WP Query` is made to look for an image id. **Not implemented yet.**
+
+### API Fields
+
+- **fields=field1,field2...**
+
+    
  
