@@ -1,0 +1,40 @@
+Frontity WP plugin adds the next queries to the REST API:
+
+### Html Purifier
+- **htmlPurifier=true** 
+
+    Activates the Html Purifier. **Not implemented yet.**
+
+- **purgeHtmlPurifierCache=true**
+
+    Purges the internal cache of the Html Purifier. **Not implemented yet.**
+
+- **disableHtmlPurifierCache=true**
+
+    Disables the internal cache of the Html Purifier. **Not implemented yet.**
+
+- **htmlPurifierAllowedAttributes=attr1,attr2...**
+
+    Don't remove these attributes from the content html. **Not implemented yet.**
+
+### Content Media
+
+- **contentMedia=true**
+  - Extract ids from the content images and add `data-attachment-id` and `data-attachment-id-source` to the html.
+  - Add a `content_media` array with those ids.
+  - Add a new endpoint to `/wp/v2/media` in `_links` to retrieve all those images when using `_embed=true`.
+
+    **Not implemented yet.**
+
+- **disableContentMediaWpQuery=true**
+
+    Disable the last resort when looking for image ids, which is using a `WP Query`. **Not implemented yet.**
+
+- **purgeContentMediaTransients=true**
+
+    Purge the WP transients created each time a `WP Query` is made to look for an image id. **Not implemented yet.**
+
+- **disableContentMediaTransients=true**
+
+    Disable the use of WP transients each time a `WP Query` is made to look for an image id. **Not implemented yet.**
+ 
