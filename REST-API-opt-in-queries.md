@@ -38,9 +38,14 @@ Frontity WP plugin adds the next queries to the REST API:
 
     Disable the use of WP transients each time a `WP Query` is made to look for an image id. **Not implemented yet.**
 
-### API Fields
+### Filter Fields
 
 - **fields=field1,field2...**
 
+    If present, the API only includes those fields in the response. Similar to the field `fields` of the [WP.com REST API](https://developer.wordpress.com/docs/api/1.1/get/sites/%24site/posts/%24post_ID/) or the plugin [REST API – Filter Fields](https://wordpress.org/plugins/rest-api-filter-fields/).
+
+- **excludeFields=field1,field2...**
+
+    If present, the API excludes those fields from the response.
     
  
