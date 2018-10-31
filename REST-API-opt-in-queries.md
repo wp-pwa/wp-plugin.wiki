@@ -69,3 +69,11 @@ Frontity WP plugin adds the next queries to the REST API:
   - Adds a new endpoint to `/wp/v2/latest` in `_links` to retrieve that taxonomy when using `_embed=true`.
 
      **Not implemented yet.**
+
+### Forbidden Media (error 403)
+
+- **fixForbiddenMedia=true**
+    If present, the plugin detach those media images requested that belong to not published posts, in order to 
+    avoid a `rest_forbidden` error.
+
+     **Not implemented yet.**
