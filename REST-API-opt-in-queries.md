@@ -75,5 +75,3 @@ Frontity WP plugin adds the next queries to the REST API:
 - **fixForbiddenMedia=true**
     If present, the plugin detach those media images requested that belong to not published posts, in order to 
     avoid a `rest_forbidden` error.
-
-     **Not implemented yet.**
