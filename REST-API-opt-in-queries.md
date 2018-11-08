@@ -28,7 +28,7 @@ Frontity WP plugin adds the next queries to the REST API:
 
 - **dataAttachmentIdSources=true**
 
-    Adds `data-attachment-id-source` attributes to the html.
+    Adds `data-attachment-id-source` attributes to the html. Not implemented yet.
 
 - **disableContentMediaWpQuery=true**
 
