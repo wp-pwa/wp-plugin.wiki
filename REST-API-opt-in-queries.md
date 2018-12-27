@@ -73,5 +73,5 @@ Frontity WP plugin adds the next queries to the REST API:
 ### Forbidden Media (error 403)
 
 - **fixForbiddenMedia=true**
-    If present, the plugin detach those media images requested that belong to not published posts, in order to 
+    If present, the plugin detach those media images requested that belong to unpublished posts, in order to 
     avoid a `rest_forbidden` error.
