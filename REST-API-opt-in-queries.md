@@ -17,6 +17,10 @@ Frontity WP plugin adds the next queries to the REST API:
 
     Doesn't remove those attributes from the content html. Use first the tag followed by a colon and the atribute: `tag:attribute`. For example, `div:data-title` or `iframe:frameborder`. **Not implemented yet.**
 
+- **htmlPurifierAllowedEmptyTags=tag1,tag2...**
+
+    Doesn't remove those tags from the content html if they come empty. **Not implemented yet.**
+
 ### Content Media
 
 - **contentMedia=true**
